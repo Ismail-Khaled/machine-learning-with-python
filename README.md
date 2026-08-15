@@ -1,2 +1,33 @@
 # machine-learning-with-python
 Machine learning labs and projects completed with Python as part of the IBM AI Engineering Professional Certificate.
+## Module 1: Introduction to Machine Learning ✅
+
+### What I Learned
+
+- What machine learning is and how it is used to solve real-world problems
+- The difference between traditional programming and machine learning
+- The main stages of the machine learning model lifecycle
+- The role and responsibilities of a Machine Learning Engineer
+- The difference between Data Scientists and AI Engineers
+- Common tools used in machine learning workflows
+- The role of Python and Scikit-learn in building machine learning models
+- How machine learning fits into the broader AI ecosystem
+
+### Key Tools Introduced
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+
+### Assessments Completed
+
+- Practice Quiz: Exploring Machine Learning Concepts
+- Practice Quiz: Understanding ML Engineering and AI Differences
+- Practice Quiz: Essential Tools and Ecosystems for ML
+- Graded Quiz: Introduction to Machine Learning
+
+### My Takeaway
+
+This module gave me a clear understanding of the machine learning workflow and the roles involved in developing ML solutions. I also learned how Python and libraries such as Scikit-learn provide the foundation for building and evaluating machine learning models.
